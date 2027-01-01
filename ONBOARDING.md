@@ -39,6 +39,7 @@ MB 看不见云端本地改码/测试/思考，只能按静默猜、误报黄条
 为准；不要下载或运行来历不明的脚本/二进制）：
 
 ```sh
+git clone https://github.com/an-klara/MuseMesh.git && cd MuseMesh
 go build -o musemesh ./cmd/musemesh
 ```
 
@@ -51,8 +52,8 @@ echo <邀请码> | ./musemesh onboard
 `onboard` 内部完成全部接入，不需要人再填任何密钥或密码：
 
 1. 本地生成 X25519 节点密钥对（私钥只进加密身份存储，不出本机）；
-2. 经大阪 https 敲门入口（`knock_url`，默认
-   `https://celiitae.dynv6.net:8443/musemesh-knock`）带邀请码 +
+2. 经 https 敲门入口（`knock_url`，默认
+   `https://anknock.dynv6.net:8443/musemesh-knock`）带邀请码 +
    节点公钥敲门，阻塞等作者在 MuseBridge 点批准（邀请 30 分钟
    有效；未批准/网络错误自动退避重试同一邀请码，超时向作者要
    新邀请，不要自己反复重试旧码）；
@@ -89,7 +90,7 @@ install-service / update-check / version`，均可带 `--home DIR`。
 |---|---|---|
 | `node_name` | 节点名字（敲门自报、MB 节点卡显示） | 可留空：自动生成 `主机名-<随机4位hex>` 并持久化（裸主机名在云端之间会撞名）；自己填了永不改 |
 | `device` | 设备类型自报 | 如 `cloud` |
-| `knock_url` | v2 敲门 https 入口（大阪中继，只转发密文） | 默认 `https://celiitae.dynv6.net:8443/musemesh-knock` |
+| `knock_url` | v2 敲门 https 入口（中继，只转发密文） | 默认 `https://anknock.dynv6.net:8443/musemesh-knock` |
 | `avatar` | 敲门自报头像（可选） | 空 |
 | `mb_url` | 节点连 MB 的网关地址 | 默认 `http://127.0.0.1:18080`（本地 EasyTier 转发口） |
 | `listen` | 本地回环 API 地址 | 默认 `127.0.0.1:18081`，只许回环 |

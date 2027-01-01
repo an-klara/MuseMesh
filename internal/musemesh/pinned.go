@@ -31,14 +31,14 @@ import (
 // the tool stays reusable; an empty pin + empty config refuses
 // onboarding/updates rather than trusting blindly.
 var PinnedMBSignPubKeys = []string{
-	// MuseBridge v0.6.0 first deployment (2026-12-14), from
-	// /local/v1/signing-keys. Active first, backup second.
-	"fkbbInw0lk9MK/SgkIvEuTcYWxp7kH2YIqehHw9S64E=", // c1391c569990dbe9 active
-	"3WbZyo5ldpa0rdhqM5awSvan9oZaWr+TIZRGPfzXCN4=", // 973f279e7958f0ac backup
+	// Self-hosted MuseBridge deployment bundle-signing public keys
+	// from /local/v1/signing-keys. Active first, backup second.
+	"yYSomhHtlf+HXDcIIrHdGc/2S/hO3ndRFTKtS5lM5OI=", // c205790d7bfaa3fe active
+	"T315sjmEVpn+dgISW1TZD/PA3AUzQEC1iaRZdpN/PBc=", // c7907975db72f274 backup
 }
 
-// PinnedUpdatePubKey fingerprint bf36b564a0b45d78.
-var PinnedUpdatePubKey = "EEmB8QCHgyyvVWae7F8Jo+6YEMgqiXkIlTpGks1CMFM="
+// PinnedUpdatePubKey fingerprint 2c824cfe79dd4534.
+var PinnedUpdatePubKey = "Xz4eqZ97k+3HmmNegU1mutsO9ah1okVBoKeU6Yp0ETk="
 
 // KeyFingerprint is the short public-key identifier shown to the
 // user for comparison (sha256[:8] hex, same as MB key_id).

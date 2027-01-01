@@ -448,7 +448,7 @@ type updateState struct {
 // gates everything it returns: a tampered manifest fails the
 // signature check, and a stale one is refused by anti-downgrade.
 func DefaultUpdateManifestURL() string {
-	return "https://raw.githubusercontent.com/ASTACLE/MuseMesh/main/docs/manifests/manifest-" +
+	return "https://raw.githubusercontent.com/an-klara/MuseMesh/main/docs/manifests/manifest-" +
 		runtime.GOOS + "-" + runtime.GOARCH + ".json"
 }
 

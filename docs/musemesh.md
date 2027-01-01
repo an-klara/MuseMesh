@@ -84,8 +84,8 @@ go build -o musemesh ./cmd/musemesh
 - `network.core_path`：easytier-core 路径；空 = 先找 musemesh
   同目录，再找 PATH。内嵌释放的打包方式以当前发布为准。
 - `network.network_name`：EasyTier 网络名，`Link`。
-- `knock_url`：v2 敲门 https 入口，默认大阪中继
-  `https://celiitae.dynv6.net:8443/musemesh-knock`（只转发密文）。
+- `knock_url`：v2 敲门 https 入口，默认
+  `https://anknock.dynv6.net:8443/musemesh-knock`（只转发密文）。
 - `network.virtual_ip` / `network.peers` / `network.network_name`
   / `network.mb_virtual_ip` / `network.mb_port`：**`onboard`
   自动下发写入**，手填仅降级；不要用作者电脑的 `10.0.0.1`。

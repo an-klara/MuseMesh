@@ -42,12 +42,12 @@ import (
 	"time"
 )
 
-// DefaultKnockURL is the public https knock relay (Osaka). It only
+// DefaultKnockURL is the public https knock relay. It only
 // forwards the exchange to MuseBridge; the bundle it carries back
 // is sealed to the node key, so the relay cannot read it.
 // Parameterized via config knock_url; nothing else about the
 // deployment is baked in.
-const DefaultKnockURL = "https://celiitae.dynv6.net:8443/musemesh-knock"
+const DefaultKnockURL = "https://anknock.dynv6.net:8443/musemesh-knock"
 
 const pairingInfo = "musemesh-pairing-v2"
 

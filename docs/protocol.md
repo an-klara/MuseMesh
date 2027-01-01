@@ -22,8 +22,8 @@ pairing.go）。
 对话框喂不了密钥。v2 让节点自己生成密钥对，批准后 MB 把全部
 配置加密下发，作者只在 MB 点一次批准。
 
-敲门（无鉴权，经大阪 https 中继 `knock_url` 转发，默认
-`https://celiitae.dynv6.net:8443/musemesh-knock`，节点配置
+敲门（无鉴权，经 https 中继 `knock_url` 转发，默认
+`https://anknock.dynv6.net:8443/musemesh-knock`，节点配置
 `knock_url` 可改；中继只透传，读不到下发内容）：
 
 - `POST {knock_url}/api/v2/pairing/exchange`
